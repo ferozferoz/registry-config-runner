@@ -1,0 +1,3 @@
+api:
+  data-quality: data-quality-api-prod
+  dataset-registry: dataset-registry-api-prod

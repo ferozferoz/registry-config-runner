@@ -1,0 +1,5 @@
+spring:
+  application:
+  name: SpringDemo
+folder:
+  name: WCR-2334
